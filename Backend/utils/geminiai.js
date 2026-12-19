@@ -26,9 +26,10 @@ const getGroqAIResponse = async (input) => {
     }
 
     const payload = {
-      model: "llama-3.1-8b-instant",
+      model: "openai/gpt-oss-20b",
       messages,
       temperature: 0.7,
+      max_completion_tokens: 4096,
     };
 
     const response = await fetch(url, {
